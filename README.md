@@ -33,6 +33,18 @@ gemini extensions install https://github.com/thrivedesk/thrivedesk-mcp
 
 Then approve the connection on the ThriveDesk page that opens: pick a workspace and a Read-only, Standard or Full access preset.
 
+## Agent skills
+
+The `skills/` folder has ready-made skills for common help desk tasks: connect, triage, reply and report. Install them in Claude Code, Cursor, Codex and other agents:
+
+```
+npx skills add thrivedesk/thrivedesk-mcp
+```
+
+## Agent Plugin
+
+This repository is an [Agent Plugin](https://agent-plugins.org): `plugin.json` is the manifest, `mcp.json` adds the server and `skills/` adds the skills. Instructions for coding agents are in [AGENTS.md](AGENTS.md).
+
 ## What it can do
 
 28 actions across conversations, contacts, inboxes, live chat, knowledge base, saved replies, notifications, reports and attachments. Full list and permissions: https://help.thrivedesk.com/en/mcp
