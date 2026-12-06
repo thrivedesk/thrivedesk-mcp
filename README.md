@@ -35,15 +35,15 @@ Then approve the connection on the ThriveDesk page that opens: pick a workspace 
 
 ## Agent skills
 
-The `skills/` folder has ready-made skills for common help desk tasks: connect, triage, reply and report. Install them in Claude Code, Cursor, Codex and other agents:
+Ready-made skills for common help desk tasks (connect, triage, reply and report) live in [thrivedesk/skills](https://github.com/thrivedesk/skills). Install them in Claude Code, Cursor, Codex and other agents:
 
 ```
-npx skills add thrivedesk/thrivedesk-mcp
+npx skills add thrivedesk/skills
 ```
 
 ## Agent Plugin
 
-This repository is an [Agent Plugin](https://agent-plugins.org): `plugin.json` is the manifest, `mcp.json` adds the server and `skills/` adds the skills. Instructions for coding agents are in [AGENTS.md](AGENTS.md).
+This repository is an [Agent Plugin](https://agent-plugins.org): `plugin.json` is the manifest and `mcp.json` adds the server. Instructions for coding agents are in [AGENTS.md](AGENTS.md).
 
 ## What it can do
 

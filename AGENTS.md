@@ -11,7 +11,6 @@ This repository holds the public configuration for the ThriveDesk MCP server. Th
 | `plugin.json` | Agent Plugin manifest (https://agent-plugins.org). It is a closed schema: do not add top-level fields. Put client-specific data under `extensions`. |
 | `mcp.json` | MCP server config for Agent Plugin clients. |
 | `gemini-extension.json` | Gemini CLI extension manifest. |
-| `skills/<name>/SKILL.md` | Agent skills for common ThriveDesk tasks. |
 | `llms-install.md` | Install steps for agents that set up the server for a person. |
 | `assets/` | Logos. |
 
@@ -32,20 +31,11 @@ The person needs a ThriveDesk Standard or Unlimited plan.
 
 ## Skills
 
-| Skill | Use it to |
-| --- | --- |
-| `connect-thrivedesk-mcp` | Connect an assistant to a workspace and fix connection errors. |
-| `triage-thrivedesk-conversations` | Find, read, tag, assign and move conversations. |
-| `reply-to-thrivedesk-customers` | Draft, schedule or send replies safely. |
-| `report-on-thrivedesk-helpdesk` | Pull conversation and agent reports for a date range. |
-
-Install them with `npx skills add thrivedesk/thrivedesk-mcp`.
+The agent skills for ThriveDesk (connect, triage, reply and report) are in https://github.com/thrivedesk/skills. Install them with `npx skills add thrivedesk/skills`.
 
 ## Editing this repository
 
-- The skills are copies. Their source is the ThriveDesk website, which serves them at https://www.thrivedesk.com/.well-known/agent-skills/index.json. Change both copies together.
 - Keep `plugin.json`, `gemini-extension.json` and `README.md` in step when the description or version changes.
-- Each `SKILL.md` needs `name` and `description` frontmatter, and `name` must match its folder.
 
 ## More information
 
